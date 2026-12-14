@@ -1,0 +1,9 @@
+class ProductsController
+  def create: -> untyped
+
+  def delete: -> untyped
+
+  private
+
+  def sanitize_params: -> Hash[Symbol, ActionController::Parameters]
+end
