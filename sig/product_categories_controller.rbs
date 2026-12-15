@@ -1,0 +1,17 @@
+class ProductCategoriesController
+  @product_category: ProductCateory
+
+  def create: -> untyped
+
+  def destroy: -> untyped
+
+  def index: -> untyped
+
+  def show: -> untyped
+
+  def update: -> untyped
+
+  private
+
+  def find_product_category: -> ProductCateory
+end

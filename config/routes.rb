@@ -8,4 +8,5 @@ Rails.application.routes.draw do
   # Defines the root path route ("/")
   # root "posts#index"
   resources :products, only: %i[create update destroy index show]
+  resources :product_categories, except: %i[new edit]
 end
