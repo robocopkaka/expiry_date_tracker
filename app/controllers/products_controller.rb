@@ -10,8 +10,8 @@ class ProductsController < ApplicationController
     render json: ProductSerializer.new(product)
   end
   def create
-    product = Product.create(sanitize_params)
-    serialized = ProductSerializer.new(product).serializable_hash.to_json
+    product = Product.create!(sanitize_params)
+    serialized = ProductSerializer.new(product).serializable_hash
     render json: serialized
   end
 
@@ -35,9 +35,9 @@ class ProductsController < ApplicationController
     {
       id: params[:id],
       name: params[:name],
-      category: params[:category],
       purchase_date: params[:purchase_date],
-      expiry_date: params[:expiry_date]
+      expiry_date: params[:expiry_date],
+      product_category_id: params[:product_category_id]
     }.compact
   end
 end
